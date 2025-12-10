@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+body {
+    font-family: 'Tajawal', sans-serif;
+}
+
+/* إخفاء أسهم زيادة/نقصان الأرقام في حقول الإدخال */
+/* لمتصفحات كروم وسفاري وإيدج */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* لمتصفح فايرفوكس */
+input[type=number] {
+    -moz-appearance: textfield; /* خاص بفايرفوكس */
+    appearance: textfield;      /* الخاصية القياسية (للمستقبل) */
+}
+
+/* حركة نبض بطيئة مخصصة */
+.animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: .8;
+    }
+}
