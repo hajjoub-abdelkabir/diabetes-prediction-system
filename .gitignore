@@ -1,0 +1,28 @@
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+*.local
+config.local.*
+
+# Credentials and private key material
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database dumps and sensitive local data
+backups/
+dumps/
+local-data/
+*.dump
+*.dmp
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
