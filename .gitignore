@@ -12,11 +12,10 @@ secrets.*
 *.p12
 *.pfx
 
-# Database dumps and local databases
-*.db
-*.sqlite
-*.sqlite3
-*.sql
+# Database dumps and sensitive local data
+backups/
+dumps/
+local-data/
 *.dump
 *.dmp
 
@@ -27,4 +26,3 @@ __pycache__/
 venv/
 .vscode/
 .idea/
-
